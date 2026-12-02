@@ -1,6 +1,8 @@
 ### Hi, I'm Yeliz 👋
 
-Data Scientist at Vakko, working in fashion retail. I've built two data warehouses from scratch and work across the full path from raw transactions to models the business acts on: churn, customer value, segmentation and campaign targeting. Lately I've been building LLM applications with retrieval and tool use.
+Data scientist and analyst with five years in retail and logistics. I've built two data warehouses from scratch, each time moving the company's data from Oracle to AWS and rebuilding every table with SQL stored procedures. In fashion retail I worked on CRM and e-commerce analytics, customer and campaign analysis and churn prediction; in logistics, on delivery performance and automated reporting. Lately I've been building LLM applications with retrieval, tool use and human review.
+
+**Tools:** SQL and stored procedures · Python · Oracle · AWS (Redshift, Glue, Lambda, Athena) · GCP (BigQuery, Looker) · dbt · DuckDB · Airflow · Claude API and MCP
 
 **Featured projects**
 
@@ -9,4 +11,4 @@ Data Scientist at Vakko, working in fashion retail. I've built two data warehous
 - [**retail-churn-model**](https://github.com/yelizsari/retail-churn-model): End-to-end churn project for a multi-brand fashion retailer. Synthetic data simulator (~8M transactions), BG/NBD and LightGBM, calibration and SHAP, campaign targeting, A/B test and uplift.
 - [**rag-asistan**](https://github.com/yelizsari/rag-asistan): Claude-based customer assistant. BM25 retrieval with a measured eval set plus tool use (order lookup, return eligibility, shipping cost), tested and running in CI.
 
-<sub>🇹🇷 Moda perakendesinde veri bilimci. Uçtan uca veri ambarı, müşteri analitiği ve LLM uygulamaları.</sub>
+<sub>🇹🇷 Perakende ve lojistikte beş yıllık veri bilimi ve analitik deneyimi. İki kez sıfırdan veri ambarı (Oracle → AWS), müşteri analitiği ve LLM uygulamaları.</sub>
