@@ -11,4 +11,3 @@ Data scientist and analyst with five years in retail and logistics. I've built t
 - [**retail-churn-model**](https://github.com/yelizsari/retail-churn-model): End-to-end churn project for a multi-brand fashion retailer. Synthetic data simulator (~8M transactions), BG/NBD and LightGBM, calibration and SHAP, campaign targeting, A/B test and uplift.
 - [**rag-asistan**](https://github.com/yelizsari/rag-asistan): Claude-based customer assistant. BM25 retrieval with a measured eval set plus tool use (order lookup, return eligibility, shipping cost), tested and running in CI.
 
-<sub>🇹🇷 Perakende ve lojistikte beş yıllık veri bilimi ve analitik deneyimi. İki kez sıfırdan veri ambarı (Oracle → AWS), müşteri analitiği ve LLM uygulamaları.</sub>
